@@ -9,6 +9,7 @@ install:
 	@$(ADD) flake8
 	@$(ADD) mypy
 	@$(ADD) pydantic
+	@$(ADD) fire
 
 clean:
 	@find . -type f -name "*.pyc" -delete
